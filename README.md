@@ -28,7 +28,7 @@ Hesaplama, bir dönemde **iki sınav** yapıldığını ve her bölümün (yazı
 
 ## 🚀 Nasıl Kullanılır?
 
-1. `dil.py` dosyasındaki kodu kopyalayın.
+1. `languages.py` dosyasındaki kodu kopyalayın.
 2. [Streamlit Playground](https://streamlit.io/playground) sayfasını açın.
 3. Kodu yapıştırıp çalıştırın.
 4. Dersinizi seçin.
